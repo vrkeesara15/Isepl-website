@@ -124,7 +124,7 @@ AIR = dict(
     ],
     after='''<section class="section tight"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Sector-wise deployment</div><h2>Indoor environmental quality, by sector.</h2></div>
-  <div class="panel on" style="grid-template-columns:repeat(3,1fr)">
+  <div class="panel on cols3">
     <div class="app c-air rv"><span class="dot"><i></i>Infrastructure &amp; commercial</span><h4>Offices, hospitals, hotels</h4><p>Real-time AQI monitoring and HEPA purification for occupied commercial spaces.</p></div>
     <div class="app c-air rv d1"><span class="dot"><i></i>Residential &amp; townships</span><h4>Apartments, villas, clubhouses</h4><p>Smart AQI monitors, indoor air purification and whole-home filtered fresh air.</p></div>
     <div class="app c-air rv d2"><span class="dot"><i></i>Industrial &amp; manufacturing</span><h4>Occupied areas</h4><p>Focused on occupied offices, control rooms and amenity spaces within industrial sites.</p></div>
@@ -286,7 +286,7 @@ WATER = dict(
       <h3>How a heat pump delivers 4x the heat</h3>
       <div class="hp-eq"><div><b>3 kW</b><span>Free heat from ambient air</span></div><i>+</i><div><b>1 kW</b><span>Electricity to the compressor</span></div><i>=</i><div class="out"><b>4 kW</b><span>Hot water output, up to 60 °C</span></div></div>
       <p>Air passes over an evaporator coil and its heat transfers to the refrigerant; the compressor raises its temperature; a heat exchanger passes that heat to the water; the refrigerant expands and the cycle repeats, all year and in any weather.</p>
-      <div class="glance" style="grid-template-columns:repeat(2,1fr);margin-top:22px">
+      <div class="glance two" style="margin-top:22px">
         <div><b>55–60 °C</b><span>Heat pump outlet water</span></div>
         <div><b>−7 to 43 °C</b><span>Working ambient range</span></div>
         <div><b>COP 4.4</b><span>Residential heat pump water heaters</span></div>
@@ -489,7 +489,7 @@ EARTH = dict(
 
 <section class="section" id="sites"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Application-wise solutions</div><h2>The right system for every site.</h2><p class="lead">Typical combinations of roof drainage, channels and underground storage.</p></div>
-  <div class="panel on" style="grid-template-columns:repeat(4,1fr)">
+  <div class="panel on cols4">
     {''.join(f'<div class="app c-earth rv"><h4>{t}</h4><p>{d}</p></div>' for t, d in [
       ('Airports & terminals', 'Siphonic roofs · E600 / D400 apron channels · attenuation tank'),
       ('Malls & commercial centres', 'Siphonic roofs · B125 / C250 ramp channels · harvesting for flushing and cooling'),
@@ -509,7 +509,7 @@ EARTH = dict(
         <li>EN 1433, EN 1253, BS 8490 and BS EN 12056-3 product and design standards</li>
       </ul></div>
     <div><h3>How we deliver</h3>
-      <div class="steps" style="grid-template-columns:repeat(5,1fr)">{''.join(f'<div class="s"><h4 style="font-size:.95rem">{x}</h4></div>' for x in ['Assess', 'Calculate', 'Supply', 'Install support', 'Commission'])}</div>
+      <div class="steps five">{''.join(f'<div class="s"><h4 style="font-size:.95rem">{x}</h4></div>' for x in ['Assess', 'Calculate', 'Supply', 'Install support', 'Commission'])}</div>
       <p style="font-size:.88rem;color:var(--muted);margin-top:18px">Local permissions, test documentation and authority acceptance are project-specific. ISEPL shares available documentation and advises on what your site needs. Send us the roof plan and site details for a sizing recommendation and layout.</p></div>
   </div>
 </div></section>
@@ -574,7 +574,7 @@ SKY = dict(
     ],
     after=f'''<section class="section" id="sectors"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Sector-wise deployment</div><h2>Where the Sky vertical applies.</h2></div>
-  <div class="panel on" style="grid-template-columns:repeat(3,1fr)">
+  <div class="panel on cols3">
     <div class="app c-sky rv"><span class="dot"><i></i>Industrial &amp; manufacturing</span><h4>High-bay daylight, quieter floors</h4><p>High-bay daylighting, factory acoustic baffles, loading-bay tensile canopies.</p></div>
     <div class="app c-sky rv d1"><span class="dot"><i></i>Infrastructure &amp; commercial</span><h4>Concourses, auditoriums, plazas</h4><p>Terminal concourse daylighting, auditorium acoustics, stadium and plaza roofs.</p></div>
     <div class="app c-sky rv d2"><span class="dot"><i></i>Residential &amp; townships</span><h4>Villas, clubhouses, terraces</h4><p>Villa and core daylighting, clubhouse acoustics, terrace and EV parking canopies.</p></div>
