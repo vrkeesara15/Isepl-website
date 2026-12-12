@@ -50,7 +50,7 @@ def page():
         cards += f'''<a class="el-card c-{k} rv d{i % 3}" href="{pg}">{media}{soon}
   <div class="body"><span class="tag">{icon(k)} {name} · {skt}</span><h3>{title}</h3><p>{short}</p><span class="go">{'Learn more' if k == 'sky' else 'Explore solutions'} {icon('arrow')}</span></div></a>
 '''
-    h += f'''<section class="section" id="solutions"><div class="wrap">
+    h += f'''<section class="section" id="solutions"><div class="wrap" id="concept">
   <div class="section-head center rv"><div class="eyebrow">Our Solutions</div><h2>Five elements. One integrated partner.</h2>
   <p class="lead">Every building depends on hidden systems working together. We bring air, fire, water, earth and energy under one roof, so there is one team accountable for performance.</p></div>
   <div class="el-grid">{cards}</div>
@@ -121,7 +121,7 @@ def page():
             el = next(e for e in ELEMENTS if e[0] == k)
             cards += f'<a class="app c-{k}" href="{el[3]}"><span class="dot"><i></i>{el[1]}</span><h4>{t}</h4><p>{d}</p></a>'
         panels += f'<div class="panel{" on" if i == 0 else ""}" id="{pid}" role="tabpanel">{cards}</div>'
-    h += f'''<section class="section soft" id="applications"><div class="wrap" data-tabs>
+    h += f'''<section class="section soft" id="sectors"><div class="wrap" data-tabs>
   <div class="section-head center rv"><div class="eyebrow">Applications</div><h2>Find the right solution for your building.</h2>
   <p class="lead">Choose your sector to see how we help projects like yours.</p></div>
   <div class="tabs rv" role="tablist">{tabs}</div>
