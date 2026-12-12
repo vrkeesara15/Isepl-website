@@ -13,7 +13,7 @@ Static marketing website for Integra Sustainable Enterprises Pvt. Ltd. (ISEPL), 
 
 ## Edit content
 
-Change text in `build/home.py` (home page), `build/elements.py` (Air, Fire, Water, Earth, Sky pages), `build/build.py` (contact page) or `build/layout.py` (contact details, header, footer), then run:
+Change text in `build/content.py` (company facts: founder, team size, IIT mentors, five verticals, sector matrix), `build/home.py` (home page), `build/about.py` (about page), `build/elements.py` (Sky, Air, Fire, Water, Earth pages), `build/build.py` (contact page) or `build/layout.py` (contact details, header, footer), then run:
 
 ```
 python3 build/build.py
@@ -45,7 +45,7 @@ Full guide: [docs/DEPLOY-GCP.md](docs/DEPLOY-GCP.md). Short version:
 
 ## CI/CD
 
-- **CI** (`.github/workflows/ci.yml`, GitHub Actions) runs on every push and pull request: regenerates the pages and fails if `site/` is out of date, checks every link and image, builds the Docker image and smoke-tests every page in the running container.
+- **CI** (`.github/workflows/ci.yml`, GitHub Actions) runs on every push and pull request: regenerates the pages and fails if `site/` is out of date, checks every link and image, checks that required content (five elements, founder, team, IIT Roorkee mentors, catalog sections) is present (`tools/test_content.py`), builds the Docker image and smoke-tests every page in the running container.
 - **CD** is Railway's GitHub integration: each push to `main` redeploys automatically. Turn on **Wait for CI** in the Railway service settings so a deploy only goes out after CI passes.
 
 ## Enquiry form

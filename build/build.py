@@ -3,6 +3,7 @@ import os
 from icons import icon
 from layout import head, header, footer, ELEMENTS, PHONE, PHONE_TEL, EMAIL, SALES, ADDRESS, ADDRESS_HTML, WA_LINK
 import home
+import about
 import elements as E
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
@@ -59,11 +60,12 @@ def contact():
 
 PAGES = {
     'index.html': home.page,
+    'about.html': about.page,
     'air.html': lambda: E.element_page(E.AIR),
     'fire.html': lambda: E.element_page(E.FIRE),
     'water.html': lambda: E.element_page(E.WATER),
     'earth.html': lambda: E.element_page(E.EARTH),
-    'sky.html': E.sky_page,
+    'sky.html': lambda: E.element_page(E.SKY),
     'contact.html': contact,
 }
 

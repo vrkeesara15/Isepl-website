@@ -3,8 +3,9 @@
 build:          ## Regenerate HTML pages in site/ from build/*.py
 	python3 build/build.py
 
-check: build    ## Regenerate and verify every link/image
+check: build    ## Regenerate and verify every link/image and required content
 	python3 tools/check_site.py
+	python3 tools/test_content.py
 
 serve: build    ## Preview at http://localhost:8000
 	cd site && python3 -m http.server 8000
