@@ -46,6 +46,9 @@ P = {
     'house': '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
     'recover': '<path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/>',
     'solar': '<path d="M4 20l2-9h12l2 9z"/><path d="M5 15.5h14M10 11l-1 9M14 11l1 9"/><circle cx="12" cy="5" r="2"/><path d="M12 1v.5M8 5h-.5M16.5 5H16"/>',
+    'acoustic': '<path d="M4 9v6M8 6v12M12 3v18M16 7v10M20 10v4"/>',
+    'tent': '<path d="M2 20L12 4l10 16"/><path d="M12 4c-1.5 6-4 11-7.5 16M12 4c1.5 6 4 11 7.5 16"/><path d="M2 20h20"/>',
+    'tube': '<circle cx="12" cy="4.5" r="2.5"/><path d="M9.5 8h5l-1 13h-3z"/><path d="M6 21h12"/><path d="M5 5H3M21 5h-2M6.5 1.5 5.5.5M17.5 1.5l1-1"/>',
     'users': '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/>',
     'chart': '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/>',
 }

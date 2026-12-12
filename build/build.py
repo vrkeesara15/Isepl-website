@@ -65,7 +65,7 @@ PAGES = {
     'fire.html': lambda: E.element_page(E.FIRE),
     'water.html': lambda: E.element_page(E.WATER),
     'earth.html': lambda: E.element_page(E.EARTH),
-    'sky.html': E.sky_page,
+    'sky.html': lambda: E.element_page(E.SKY),
     'contact.html': contact,
 }
 

@@ -19,9 +19,11 @@ def element_page(d):
     el = next(e for e in ELEMENTS if e[0] == k)
     h = head(d['meta_title'], d['meta_desc'], 'el-' + k)
     h += header('solutions')
+    hero_media = (f'<img src="{d["hero_img"]}" alt="" style="object-position:{d.get("hero_pos", "center")}">' if d.get('hero_img')
+                  else '<div class="art art-sky" style="position:absolute;inset:0;z-index:-2"></div>')
     sub = ''.join(f'<a href="#{a}">{t}</a>' for a, t in d['subnav'])
     h += f'''<section class="page-hero">
-  <img src="{d['hero_img']}" alt="" style="object-position:{d.get('hero_pos', 'center')}">
+  {hero_media}
   <div class="wrap">
     <div class="crumbs rv"><a href="index.html">Home</a> / <a href="index.html#solutions">Solutions</a> / {el[1]}</div>
     <div class="chip-el rv">{icon(k)}</div>
@@ -63,7 +65,7 @@ def steps(items):
 # ------------------------------------------------------------------ AIR
 AIR = dict(
     key='air',
-    meta_title='Whole-Home Clean Air | ONEAIR LIVING | ISEPL',
+    meta_title='Indoor Environmental Quality & Whole-Home Clean Air | ISEPL',
     meta_desc='Positive-pressure, medical-grade filtered fresh air for premium villas, hospitals, hotels and VIP residences. PM2.5 in single digits, CO2 below 1000 ppm.',
     hero_img='assets/img/air-diffuser-room.jpg', hero_pos='center 30%',
     h1='Clean air in every corner, 24/7.',
@@ -111,7 +113,7 @@ AIR = dict(
              points=['Blocks outdoor pollution at the source', 'Even air quality in every room', 'Silent, energy-efficient operation']),
         dict(icon='filter', title='Medical-grade filtration', desc='Multi-stage filtration including HEPA-class media and optional UV-C for anti-pathogen treatment.',
              points=['Captures PM2.5, PM10, pollen and allergens', 'Suitable for clinics and patient areas', 'Easy, scheduled filter service']),
-        dict(icon='sensor', title='Real-time IAQ monitoring', desc='CO₂, PM2.5 and VOC sensors make the invisible visible, with live readings and alerts.',
+        dict(icon='sensor', title='Real-time IAQ monitoring', desc='Sensor networks tracking PM2.5, PM10, CO₂, TVOCs, temperature and humidity make the invisible visible, with live readings and alerts.',
              points=['Live dashboards for homes and facilities', 'Data to verify WHO-aligned targets', 'Automatic fan-speed control']),
         dict(icon='recover', title='Energy-recovery ventilation', desc='Heat and energy recovery that brings in fresh air while retaining indoor cooling.',
              points=['Lower air-conditioning load', 'Balanced ventilation for large homes', 'Ideal for always-closed, air-conditioned spaces']),
@@ -120,6 +122,15 @@ AIR = dict(
         dict(icon='shield', title='Clean-air zones for critical spaces', desc='Higher-pressure, higher-filtration zones for bedrooms, nurseries, ICUs and VIP suites.',
              points=['Tailored air-change rates', 'Positive pressure isolation', 'Independent monitoring per zone']),
     ],
+    after='''<section class="section tight"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Sector-wise deployment</div><h2>Indoor environmental quality, by sector.</h2></div>
+  <div class="panel on" style="grid-template-columns:repeat(3,1fr)">
+    <div class="app c-air rv"><span class="dot"><i></i>Infrastructure &amp; commercial</span><h4>Offices, hospitals, hotels</h4><p>Real-time AQI monitoring and HEPA purification for occupied commercial spaces.</p></div>
+    <div class="app c-air rv d1"><span class="dot"><i></i>Residential &amp; townships</span><h4>Apartments, villas, clubhouses</h4><p>Smart AQI monitors, indoor air purification and whole-home filtered fresh air.</p></div>
+    <div class="app c-air rv d2"><span class="dot"><i></i>Industrial &amp; manufacturing</span><h4>Occupied areas</h4><p>Focused on occupied offices, control rooms and amenity spaces within industrial sites.</p></div>
+  </div>
+</div></section>
+''',
     apps_title='Built for spaces where air matters most.',
     apps_lead='We focus on premium projects where occupants expect, and notice, the best indoor air.',
     apps=['Premium villas', 'Luxury apartments', 'Hospitals', 'Clinics & wellness centres', 'Premium hotels', 'Politician & VIP residences', 'Offices & workspaces', 'Gyms & studios', 'Schools & learning spaces', 'Retail & commercial'],
@@ -519,30 +530,61 @@ EARTH = dict(
 )
 
 
-# ------------------------------------------------------------------ SKY (coming soon)
-def sky_page():
-    h = head('Solar Solutions, Coming Soon | ISEPL', 'ISEPL Space / Sky: solar products for special applications, launching soon.', 'el-sky')
-    h += header('solutions')
-    h += f'''<section class="page-hero soon-hero" style="background:linear-gradient(160deg,#1c1240 0%,#3b2577 50%,#7b4bc4 100%)">
-  <div class="art art-sky" style="position:absolute;inset:0;z-index:-2;opacity:.9"></div>
-  <div class="wrap">
-    <div class="crumbs rv"><a href="index.html">Home</a> / <a href="index.html#solutions">Solutions</a> / Space / Sky</div>
-    <div class="chip-el rv">{icon('sky')}</div>
-    <div class="eyebrow rv">Space / Sky · Akasha · Coming soon</div>
-    <h1 class="rv d1">Harnessing the sky. Launching soon.</h1>
-    <p class="lead rv d2">We are finalising a range of solar products for special applications, engineered with the same design, supply, erection and commissioning approach as our other four elements.</p>
-    <form class="notify rv d3" data-notify><input type="text" required placeholder="Your email or phone number" aria-label="Your email or phone number"><button class="btn btn-primary" type="submit">Notify me {icon('arrow')}</button></form>
+# ------------------------------------------------------------------ SKY
+SKY = dict(
+    key='sky',
+    meta_title='Tubular Daylighting, Acoustics & Tensile Roofing | ISEPL',
+    meta_desc='ISEPL Sky (Akasha): tubular daylighting systems, architectural and industrial acoustics, and tensile membrane roofing for industrial, infrastructure and residential projects.',
+    hero_img=None,
+    h1='The space overhead, engineered.',
+    lead='The Sky vertical covers the overhead spatial and acoustic envelope: glare-free daylight brought deep indoors, sound brought under control, and lightweight membrane roofs that span column-free.',
+    subnav=[('envelope', 'The envelope'), ('solutions', 'Solutions'), ('sectors', 'By sector'), ('applications', 'Applications')],
+    body=f'''<section class="section" id="envelope"><div class="wrap split" style="align-items:start">
+  <div class="rv">
+    <div class="eyebrow">01 · Akasha · Overhead spatial &amp; acoustic envelope</div>
+    <h2>Light, sound and shelter: the element above us.</h2>
   </div>
-</section>
-<section class="section"><div class="wrap">
-  <div class="section-head center rv"><div class="eyebrow">What to expect</div><h2>Solar, engineered for special applications.</h2><p class="lead">Our upcoming portfolio will complement our air, fire, water and earth solutions, so buildings run cleaner and more self-sufficiently.</p></div>
-  <div class="prod-grid">
-    <article class="prod rv"><div class="ph icon">{icon('solar')}</div><div class="bd"><h3>Special-application solar</h3><p style="margin:0">Solar solutions selected for specific site and process needs, beyond standard rooftop installations.</p></div></article>
-    <article class="prod rv d1"><div class="ph icon">{icon('heat')}</div><div class="bd"><h3>Integrated with our systems</h3><p style="margin:0">Designed to work alongside heat pumps, ventilation and water systems for combined energy savings.</p></div></article>
-    <article class="prod rv d2"><div class="ph icon">{icon('tools')}</div><div class="bd"><h3>Turnkey delivery</h3><p style="margin:0">One partner for design, supply, erection and commissioning.</p></div></article>
+  <div class="rv d1">
+    <p class="lead">Akasha, space, is the element that holds all the others. In a building it is the overhead envelope: how daylight enters, how sound behaves and how large spaces are sheltered.</p>
+    <ul class="ticks">
+      <li>Daylight without glare or heat gain, reducing daytime lighting load</li>
+      <li>Speech clarity and lower noise in factories, auditoriums and clubhouses</li>
+      <li>Weather-resistant, column-free cover for plazas, loading bays and parking</li>
+    </ul>
+  </div>
+</div>
+<div class="wrap" style="margin-top:50px">
+  <div class="stats">
+    <div class="stat rv">{icon('tube', ' style="width:32px;height:32px;color:var(--sky);margin-bottom:12px"')}<b style="font-size:1.2rem">Daylight deep indoors</b><span>Light pipes reach interior zones that windows cannot.</span></div>
+    <div class="stat rv d1">{icon('acoustic', ' style="width:32px;height:32px;color:var(--sky);margin-bottom:12px"')}<b style="font-size:1.2rem">Echo under control</b><span>Absorption treats reverberation where people work and gather.</span></div>
+    <div class="stat rv d2">{icon('tent', ' style="width:32px;height:32px;color:var(--sky);margin-bottom:12px"')}<b style="font-size:1.2rem">Column-free spans</b><span>Lightweight membranes for wide, open structures.</span></div>
+    <div class="stat rv d3">{icon('leaf', ' style="width:32px;height:32px;color:var(--sky);margin-bottom:12px"')}<b style="font-size:1.2rem">Lower energy</b><span>Less artificial lighting and limited solar heat gain.</span></div>
   </div>
 </div></section>
-'''
-    h += cta_band('Interested in solar for your project?', 'Tell us about your requirement today. We will get in touch as soon as our solar range is ready.')
-    h += footer()
-    return h
+''',
+    sol_title='Spatial & acoustic envelope solutions',
+    sol_lead='Specialised products, sized and engineered for the space, from a villa core to a terminal concourse.',
+    products=[
+        dict(icon='tube', title='Tubular daylighting systems', desc='Light pipes channelling glare-free daylight deep indoors while limiting solar heat gain.',
+             points=['High-bay daylighting for factories and warehouses', 'Concourse and corridor daylighting', 'Villa and core daylighting in homes']),
+        dict(icon='acoustic', title='Architectural & industrial acoustics', desc='Baffles, ceiling clouds and absorption panels for echo and reverberation control.',
+             points=['Factory acoustic baffles', 'Auditorium and clubhouse acoustics', 'Offices, studios and learning spaces']),
+        dict(icon='tent', title='Tensile membrane roofing', desc='Lightweight, weather-resistant PVC/PTFE structures for column-free spans.',
+             points=['Loading-bay and terrace canopies', 'Stadium and plaza roofs', 'EV parking canopies']),
+    ],
+    after=f'''<section class="section" id="sectors"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Sector-wise deployment</div><h2>Where the Sky vertical applies.</h2></div>
+  <div class="panel on" style="grid-template-columns:repeat(3,1fr)">
+    <div class="app c-sky rv"><span class="dot"><i></i>Industrial &amp; manufacturing</span><h4>High-bay daylight, quieter floors</h4><p>High-bay daylighting, factory acoustic baffles, loading-bay tensile canopies.</p></div>
+    <div class="app c-sky rv d1"><span class="dot"><i></i>Infrastructure &amp; commercial</span><h4>Concourses, auditoriums, plazas</h4><p>Terminal concourse daylighting, auditorium acoustics, stadium and plaza roofs.</p></div>
+    <div class="app c-sky rv d2"><span class="dot"><i></i>Residential &amp; townships</span><h4>Villas, clubhouses, terraces</h4><p>Villa and core daylighting, clubhouse acoustics, terrace and EV parking canopies.</p></div>
+  </div>
+  <div class="callout rv" style="border-left-color:var(--sky);background:#f4effb;margin-top:34px"><b>Also in development: solar for special applications.</b><p>We are evaluating solar products for specific site and process needs, to complement the Sky vertical. <a href="contact.html?interest=sky">Register your interest</a>.</p></div>
+</div></section>
+''',
+    apps_title='Envelopes for spaces people use.',
+    apps_lead='Industrial, infrastructure and residential projects where daylight, acoustics and open cover matter.',
+    apps=['Factories & warehouses', 'Airport & metro concourses', 'Auditoriums', 'Stadiums & plazas', 'Clubhouses', 'Villas & apartments', 'Offices & studios', 'Schools & campuses', 'EV parking'],
+    regions='Pan-India focus · project teams in South and West India',
+    cta_title='Let’s design the space overhead.',
+)
