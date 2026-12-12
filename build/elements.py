@@ -248,26 +248,72 @@ WATER = dict(
     meta_desc='Special-application pipeline solutions, pipe repair couplings, thermoplastic valves, water treatment engineering and chemicals, and heat pumps for industrial, commercial and residential projects.',
     hero_img='assets/img/water-texture.jpg', hero_pos='center',
     h1='Water that moves safely, stays clean and heats efficiently.',
-    lead='Complete water solutions for industrial, commercial and residential projects: special-application pipelines and valves, fast leak repair, treatment engineering and chemicals, and energy-saving heat pumps.',
-    subnav=[('solutions', 'Solutions'), ('repair', 'Repair without welding'), ('applications', 'Applications')],
+    lead='Fluid and thermal management for industrial, infrastructure and residential projects: heat pumps and water heating, no-weld pipe repair couplings, corrosion-resistant piping and valves, and STP, ETP and RO engineering.',
+    subnav=[('solutions', 'Solutions'), ('heating', 'Heat pumps & water heating'), ('repair', 'Repair without welding'), ('applications', 'Applications')],
     body='',
     sol_title='Pipelines, treatment & heating',
     sol_lead='Three capabilities, one team: distribute water and fluids reliably, treat it to the right standard, and heat it efficiently.',
     products=[
         dict(img='assets/img/thermoplastic-valves.jpg', fit='light', title='Thermoplastic valves & piping', desc='Corrosion-proof ball, butterfly, diaphragm and check valves and piping in PVC-U, PVC-C, PP-H and PVDF for chemical and high-purity lines.',
              points=['100% corrosion resistant: no rust or chemical attack', 'Manual, pneumatic and electric actuation', 'Wide temperature range, −40°C to +140°C', 'Lower total cost of ownership than metal']),
-        dict(img='assets/img/pipe-couplings.jpg', fit='contain', bg='#212a31', title='Pipe repair & joining couplings', desc='Clamp-on couplings that repair leaks, cracks and corrosion, or join pipes, without welding, threading or flanging.',
+        dict(img='assets/img/coupling-repair.jpg', fit='contain', bg='#212a31', title='Pipe repair & joining couplings', desc='Clamp-on couplings that repair leaks, cracks and corrosion, or join pipes, without welding, threading or flanging.',
              points=['Repair in 15 to 30 minutes', 'No hot work permit, minimal or no shutdown', 'Steel, stainless, ductile and cast iron, HDPE, PVC', 'DN50 to DN300 and larger']),
         dict(icon='valve', title='Special-application distribution', desc='Engineered pipelines for process, chemical, high-purity, chilled and hot water, and fire water networks.',
              points=['Material selection for the medium', 'Flow, pressure and thermal design', 'Instrumentation and flowmeters']),
-        dict(icon='treat', title='Water & wastewater treatment', desc='Engineering of treatment plants: filtration, RO/UF, softening, STP and ETP, through to zero liquid discharge.',
+        dict(icon='treat', title='WTP & WWTP engineering', desc='Design-to-commissioning of STP, ETP and RO plants: filtration, RO/UF, softening, through to water reuse.',
              points=['Process design and equipment supply', 'Modular STP and ETP plants', 'Water reuse and recycling']),
         dict(icon='chem', title='Treatment chemicals', desc='Specialty chemicals for boilers, cooling towers, RO membranes and effluent treatment.',
              points=['Antiscalants and membrane cleaners', 'Cooling and boiler water programmes', 'Dosing systems and monitoring']),
-        dict(icon='heat', title='Heat pumps', desc='High-efficiency heat pumps for hot water and process heating in homes, hotels, hospitals and industry.',
-             points=['Up to 3 to 4 times more efficient than electric heating', 'Lower fuel and operating cost', 'Residential, commercial and industrial capacities']),
+        dict(img='assets/img/heat-pump-outdoor.jpg', title='Heat pumps & water heating', desc='Air-source heat pumps, electric and gas water heaters, condensing units, boilers and storage for every scale of hot water demand.',
+             points=['About 4x the heat per unit of electricity', 'Residential heat pumps with COP up to 4.4', 'Commercial air-source units from 18 to 102 kW', 'Electric storage from 45 to 9,464 L']),
     ],
-    after=f'''<section class="section" id="repair"><div class="wrap">
+    after=f'''<section class="section" id="heating"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Heat pumps &amp; water heating</div><h2>The right hot water system for every site.</h2>
+  <p class="lead">From air-source heat pumps to electric and gas storage heaters, condensing units, boilers and large storage tanks, we match the hot water system to the site, the load and the available energy source.</p></div>
+  <div class="split" style="align-items:center">
+    <div class="rv">
+      <h3>How a heat pump delivers 4x the heat</h3>
+      <div class="hp-eq"><div><b>3 kW</b><span>Free heat from ambient air</span></div><i>+</i><div><b>1 kW</b><span>Electricity to the compressor</span></div><i>=</i><div class="out"><b>4 kW</b><span>Hot water output, up to 60 °C</span></div></div>
+      <p>Air passes over an evaporator coil and its heat transfers to the refrigerant; the compressor raises its temperature; a heat exchanger passes that heat to the water; the refrigerant expands and the cycle repeats, all year and in any weather.</p>
+      <div class="glance" style="grid-template-columns:repeat(2,1fr);margin-top:22px">
+        <div><b>55–60 °C</b><span>Heat pump outlet water</span></div>
+        <div><b>−7 to 43 °C</b><span>Working ambient range</span></div>
+        <div><b>COP 4.4</b><span>Residential heat pump water heaters</span></div>
+        <div><b>99.1%</b><span>Max thermal efficiency, condensing gas</span></div>
+      </div>
+    </div>
+    <div class="rv d1" style="display:grid;grid-template-columns:1.4fr 1fr;gap:16px;align-items:end">
+      <img src="assets/img/heat-pump-unit.jpg" alt="Commercial air-source heat pump unit" loading="lazy" style="border-radius:var(--radius-lg);box-shadow:var(--shadow-lg)">
+      <img src="assets/img/water-heaters.jpg" alt="Residential heat pump water heaters" loading="lazy" style="border-radius:var(--radius-lg);background:#fff;border:1px solid var(--line)">
+    </div>
+  </div>
+
+  <h3 class="rv" style="margin:64px 0 18px">Commercial air-source heat pumps · 18 to 102 kW</h3>
+  <div class="table-scroll rv"><table class="spec"><thead><tr><th>Model (kW class)</th><th>18</th><th>23.3</th><th>37</th><th>47</th><th>77</th><th>102</th></tr></thead><tbody>
+    <tr><td>Rated power (kW)</td><td>4.5</td><td>5.5</td><td>8.9</td><td>11</td><td>20.3</td><td>23.4</td></tr>
+    <tr><td>COP (W/W)</td><td>4.00</td><td>4.24</td><td>4.16</td><td>4.27</td><td>3.83</td><td>4.36</td></tr>
+    <tr><td>Rated hot water output (L/h)</td><td>387</td><td>499</td><td>795</td><td>1,010</td><td>1,673</td><td>2,322</td></tr>
+    <tr><td>Compressors (scroll)</td><td>1</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+    <tr><td>Noise (dB(A))</td><td>~58</td><td>~59</td><td>~62</td><td>~63</td><td>~67</td><td>~73</td></tr>
+  </tbody></table></div>
+  <p class="disclaimer">380 V 3N~ / 50 Hz · R410A · IPX4. Nominal conditions: dry bulb 20 °C, wet bulb 15 °C, inlet water 15 °C, outlet water 55 °C. Indoor and outdoor models, compatible with existing water tanks.</p>
+
+  <h3 class="rv" style="margin:50px 0 18px">Quick selector</h3>
+  <div class="table-scroll rv"><table class="spec navy"><thead><tr><th>Scale / site</th><th>Recommended solutions</th><th>Typical size</th></tr></thead><tbody>
+    <tr><td>Single home</td><td>Wall-hung, lowboy or upright electric · gas atmospheric · residential heat pump</td><td>45 – 300 L</td></tr>
+    <tr><td>Apartments &amp; small commercial</td><td>Medium-duty electric · residential heat pump water heaters · gas flue damper</td><td>190 – 450 L</td></tr>
+    <tr><td>Hotels, hostels, hospitals</td><td>Commercial heat pumps with storage · condensing heaters · boilers</td><td>18 – 102 kW (heat pump)</td></tr>
+    <tr><td>Industrial &amp; large process</td><td>Industrial electric · gas heaters · boilers · hot water generators · large storage tanks</td><td>Up to 9,464 L / 586 kW</td></tr>
+  </tbody></table></div>
+  <div class="stats" style="margin-top:34px">
+    <div class="stat rv"><b>45 – 9,464 L</b><span>Electric water heaters, from wall-hung units to industrial 360 kW heaters</span></div>
+    <div class="stat rv d1"><b>Up to 212.5 kW</b><span>Gas water heaters with electronic ignition, natural gas or LPG</span></div>
+    <div class="stat rv d2"><b>146 – 586 kW</b><span>Boilers and volume heaters, up to 97% efficient, low NOx</span></div>
+    <div class="stat rv d3"><b>Up to 21,500 L</b><span>Large-volume storage tanks, glass-lined or stainless, solar coils available</span></div>
+  </div>
+  <div class="chips rv" style="margin-top:28px"><span>Hotels &amp; resorts</span><span>Hostels &amp; staff quarters</span><span>Spas &amp; wellness</span><span>Office buildings</span><span>Residential complexes</span><span>Hospitals &amp; nursing homes</span><span>Sports &amp; fitness centres</span><span>Industrial &amp; mining sites</span></div>
+</div></section>
+<section class="section" id="repair"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Emergency pipe repair</div><h2>Repair leaks in minutes. Avoid downtime for days.</h2><p class="lead">When a pipe leaks, cracks or corrodes, every minute of downtime costs money. Clamp-on repair couplings provide a fast, reliable, permanent repair, often paying for themselves in a single avoided shutdown.</p></div>
   <div class="table-scroll rv"><table class="compare">
     <thead><tr><th></th><th>Traditional repair</th><th>Coupling repair</th></tr></thead>
@@ -280,6 +326,17 @@ WATER = dict(
       <tr><td>Time to repair</td><td>Hours to days</td><td>15 to 30 minutes</td></tr>
     </tbody>
   </table></div>
+  <div class="steps rv" style="margin-top:60px"><div class="s"><h3>Spot the damage</h3><p>Leak, crack, corroded section or failed joint.</p></div><div class="s"><h3>Fit the coupling</h3><p>Position the coupling or clamp over the damage.</p></div><div class="s"><h3>Tighten &amp; resume</h3><p>Secure it and restore flow without hot work.</p></div></div>
+  <h3 class="rv" style="margin:60px 0 20px">Product range</h3>
+  <div class="trio">
+    <div class="t rv"><img src="assets/img/coupling-repair.jpg" alt="Repair coupling" loading="lazy" style="background:#212a31;object-fit:contain"><div><h4>Repair coupling</h4><p>For repairing corrosion, cracks and leaking joints on steel, cast iron, PE and PVC pipes.</p></div></div>
+    <div class="t rv d1"><img src="assets/img/coupling-clamp.jpg" alt="Repair clamp" loading="lazy" style="background:#212a31;object-fit:contain"><div><h4>Repair clamp</h4><p>Ideal for large damaged areas, pin-hole leaks and corroded sections up to 250 mm.</p></div></div>
+    <div class="t rv d2"><img src="assets/img/coupling-flex.jpg" alt="Flex and open-flex coupling" loading="lazy" style="background:#212a31;object-fit:contain"><div><h4>Flex / open-flex coupling</h4><p>For pipe connections, modifications and retrofits. Installs without removing lines.</p></div></div>
+  </div>
+  <div class="split rv" style="margin-top:40px;gap:40px;align-items:start">
+    <div><h4>Stocking range: DN50 to DN300</h4><p style="margin:0">Supplied by ISEPL for industrial, commercial and municipal clients. Share the pipe material, size (DN) and damage details for a quote.</p></div>
+    <div><h4>Pipe material compatibility</h4><div class="chips"><span>Steel</span><span>Stainless steel</span><span>Galvanised iron</span><span>Ductile iron</span><span>Cast iron</span><span>HDPE</span><span>PVC</span></div></div>
+  </div>
 </div></section>
 ''',
     apps_title='Industrial, commercial and residential water.',
