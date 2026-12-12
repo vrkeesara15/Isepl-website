@@ -348,13 +348,38 @@ WATER = dict(
 # ------------------------------------------------------------------ EARTH
 EARTH = dict(
     key='earth',
-    meta_title='Siphonic Roof Drainage & Rainwater Harvesting | ISEPL',
+    meta_title='Siphonic Roof Drainage, Drainage Channels & Rainwater Harvesting | ISEPL',
     meta_desc='Siphonic roof drainage, rainwater harvesting storage integration, surface drainage channels and special drainage products for industries in South and West India.',
     hero_img='assets/img/siphonic-roof.jpg', hero_pos='center',
-    h1='Every drop of rain, captured and put to work.',
-    lead='Rainwater harvesting and drainage engineered for large roofs and industrial sites: siphonic roof drainage integrated with storage tanks, surface drainage channels and special drainage products.',
-    subnav=[('siphonic', 'Siphonic drainage'), ('flow', 'How it works'), ('solutions', 'Solutions'), ('applications', 'Applications')],
-    body=f'''<section class="section" id="siphonic"><div class="wrap split">
+    h1='From the roof to the water table.',
+    lead='Collect fast. Convey efficiently. Then store, recharge or reuse. Siphonic roof drainage, linear drainage channels, PE manholes, underground storage and rainwater harvesting, engineered as one continuous system.',
+    subnav=[('system', 'Integrated system'), ('siphonic', 'Siphonic drainage'), ('channels', 'Drainage channels'), ('storage', 'Storage & harvesting'), ('solutions', 'Solutions'), ('sites', 'By site'), ('applications', 'Applications')],
+    body=f'''<section class="section" id="system"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Integrated underground drainage &amp; water management</div><h2>One continuous system, roof to ground.</h2>
+  <p class="lead">Siphonic roof drainage, linear drainage channels, underground storage and rainwater harvesting, engineered together for commercial, industrial, institutional and residential projects.</p></div>
+  <figure class="figure rv" style="margin:0"><img src="assets/img/drainage-system.jpg" alt="Schematic: siphonic roof outlets feed a downpipe into underground storage modules, with channel drains, recharge and pumped reuse" loading="lazy">
+    <div class="legend">
+      <span><b>1</b>Siphonic roof outlets and full-bore collector pipe</span>
+      <span><b>2</b>Single downpipe into the underground network</span>
+      <span><b>3</b>Linear drainage channel for surface run-off</span>
+      <span><b>4</b>Underground pipework</span>
+      <span><b>5</b>Modular storage: recharge, attenuation or harvesting</span>
+      <span><b>6</b>Pump and reuse: irrigation, flushing, cooling make-up</span>
+    </div></figure>
+  <div class="stats" style="margin-top:40px">
+    <div class="stat rv">{icon('roof', ' style="width:30px;height:30px;color:var(--earth);margin-bottom:12px"')}<b style="font-size:1.2rem">Fewer pipes</b><span>Siphonic roofs run full-bore and level, so fewer downpipes and no fall eating into ceiling voids.</span></div>
+    <div class="stat rv d1">{icon('channel', ' style="width:30px;height:30px;color:var(--earth);margin-bottom:12px"')}<b style="font-size:1.2rem">Strong, fast to lay</b><span>Lightweight polymer concrete channels in 1 m units, in load classes A15 to E600.</span></div>
+    <div class="stat rv d2">{icon('grid', ' style="width:30px;height:30px;color:var(--earth);margin-bottom:12px"')}<b style="font-size:1.2rem">High-void storage</b><span>Modular crates typically store over 95% of the excavated volume, even under traffic.</span></div>
+    <div class="stat rv d3">{icon('water', ' style="width:30px;height:30px;color:var(--earth);margin-bottom:12px"')}<b style="font-size:1.2rem">Recharge &amp; reuse</b><span>Harvest for irrigation and flushing, or return water to the ground through recharge.</span></div>
+  </div>
+  <div class="table-scroll rv" style="margin-top:40px"><table class="spec navy"><thead><tr><th>Solution</th><th>What it does</th><th>Best for</th><th>Key data</th></tr></thead><tbody>
+    <tr><td>Siphonic roof drainage</td><td>Drains large roofs through full-bore, level pipework with few downpipes</td><td>Airports, malls, warehouses, factories, stadiums</td><td>Cost-effective from roughly 1,000 m² of roof; designed to BS 8490 / BS EN 12056-3</td></tr>
+    <tr><td>Linear drainage channels</td><td>Collects surface run-off from landscapes, ramps, yards and roads</td><td>Walkways, car parks, kerbsides, loading yards</td><td>EN 1433 classes A15 to E600; five sizes, 55 × 100 to 300 × 300 mm</td></tr>
+    <tr><td>Underground storage and harvesting</td><td>Holds stormwater for recharge, attenuation or reuse</td><td>Podiums, car parks, campuses, industrial sites</td><td>50 to 5,000 m³ and beyond; void ratio above 95%; standard and heavy duty</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="section" id="siphonic"><div class="wrap split">
   <div class="rv">
     <div class="eyebrow">Siphonic roof drainage</div>
     <h2>Smaller pipes. Level runs. No underground pipework.</h2>
@@ -385,24 +410,100 @@ EARTH = dict(
       <tr><td>Pipe routing</td><td>Needs gradient, clashes with services</td><td>Runs level, easy coordination</td></tr>
       <tr><td>Underground pipework</td><td>Required</td><td>Not required</td></tr>
       <tr><td>Water depth at outlet</td><td>Deeper</td><td>Lower</td></tr>
+      <tr><td>Below-ground works</td><td>Trenching across the whole footprint</td><td>One consolidated connection</td></tr>
+      <tr><td>Rainwater reuse</td><td>Many scattered collection points</td><td>One high-level route into storage</td></tr>
     </tbody>
   </table></div>
+  <figure class="figure rv" style="margin:40px 0 0"><img src="assets/img/siphonic-vs-gravity.jpg" alt="Gravity drainage with sloped part-full pipes and many downpipes, compared with siphonic drainage with level full-bore pipes and one downpipe" loading="lazy"><figcaption>Simplified schematic. Outlet quantities, pipe sizes and layout are calculated for each roof area and rainfall intensity. Roofs above roughly 1,000 to 1,500 m² gain most; the benefit grows beyond 5,000 m².</figcaption></figure>
 </div></section>
 ''',
     sol_title='Drainage & harvesting solutions',
     sol_lead='From the roof to the tank to the ground: integrated systems that protect your facility from flooding and turn rainwater into a resource.',
     products=[
         dict(img='assets/img/siphonic-outlet.jpg', fit='contain', bg='#000', title='Siphonic roof drainage', desc='Complete design, supply and installation of siphonic systems for large and complex roofs.',
-             points=['Anti-block, finless outlets', 'Trafficable metal cover plates', 'Built-in membrane clamping', 'Hydraulic design calculations']),
-        dict(icon='tank', title='Rainwater harvesting & storage integration', desc='Siphonic collection integrated with storage tanks, first-flush and filtration for reuse or recharge.',
-             points=['Storage tank sizing and integration', 'First-flush and filtration', 'Groundwater recharge wells and percolation pits']),
-        dict(icon='channel', title='Surface drainage channels', desc='Pre-engineered trench and channel drains for roads, yards, loading bays and plant floors.',
-             points=['Light to heavy-duty load classes', 'Grated and slot drain options', 'Fast installation, long service life']),
-        dict(icon='roof', title='Special drainage products', desc='Engineered stormwater management for industrial sites, including runoff containment and sustainable ground protection.',
-             points=['Stormwater and flood management', 'Runoff containment', 'Custom drainage for special areas']),
+             points=['Anti-vortex outlets with built-in membrane clamping (EN 1253-2)', 'HDPE collector pipework rated for negative pressure', 'Rigid brackets and anchor clamps', 'Secondary overflow for storms beyond design']),
+        dict(icon='channel', title='Linear drainage channels', desc='Polymer concrete channels to EN 1433, from pedestrian paths to port yards.',
+             points=['Zero water absorption, frost and chemical resistant', 'Self-cleaning smooth bore', 'Light 1 m units: one-person handling', 'Load classes A15 to E600']),
+        dict(icon='grid', title='Underground storage modules', desc='Interlocking modular geocellular crates beneath car parks, podiums and landscapes.',
+             points=['Void ratio above 95%', 'Standard and heavy-duty modules', '50 to 5,000 m³ and beyond', '50 to 60 year design life, recyclable']),
+        dict(icon='tank', title='Rainwater harvesting', desc='Roof catchment, first-flush diversion, filtration, storage, pump and treatment for reuse or recharge.',
+             points=['Irrigation, flushing and cooling-tower make-up', 'Silt traps and filters at every inlet', 'Recharge pits for overflow']),
+        dict(icon='house', title='PE manholes & inspection chambers', desc='Monolithic polyethylene manholes and chambers with high structural durability.',
+             points=['Chemical resistant for industrial sites', 'Leak-tight, lightweight installation', 'Campus, roadway and podium networks']),
+        dict(icon='roof', title='Special drainage products', desc='Stormwater management for special areas, including runoff containment and indoor drainage.',
+             points=['Stormwater attenuation and flood management', 'Indoor stainless shower channels and point drains', 'Balcony drainage']),
     ],
-    two=True,
-    after='''<section class="section" style="padding-bottom:40px"><div class="wrap">
+    after=f'''<section class="section" id="channels"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Surface &amp; underground conveyance</div><h2>Linear drainage channels.</h2>
+  <p class="lead">Cast from resin-bound mineral aggregates instead of cement, polymer concrete channels combine high compressive and flexural strength with low weight. The dense, non-porous body absorbs no water, resists frost and chemicals, and the smooth bore keeps flow fast and silt out.</p></div>
+  <div class="table-scroll rv"><table class="spec"><thead><tr><th>Class · wheel load</th><th>Application environment</th><th>55×100</th><th>100×100</th><th>150×150</th><th>200×200</th><th>300×300</th></tr></thead><tbody>
+    {''.join(f'<tr><td>{c}</td><td>{a}</td>' + ''.join('<td class="ok-c">✓</td>' if x else '<td class="na-c">–</td>' for x in m) + '</tr>' for c, a, m in [
+      ('A15 · 15 kN', 'Pedestrian areas, gardens, parks, cycle paths, landscaped walkways', (1, 1, 1, 1, 1)),
+      ('B125 · 125 kN', 'Footways, residential drives, private car parks, parking decks', (1, 1, 1, 1, 1)),
+      ('C250 · 250 kN', 'Kerbside channels and road edges within 0.5 m of the carriageway', (1, 1, 1, 1, 1)),
+      ('D400 · 400 kN', 'Carriageways, hard shoulders, commercial access roads, high-traffic parking', (0, 1, 1, 1, 1)),
+      ('E600 · 600 kN', 'Loading bays, logistics hubs, ports, docks, airports, industrial yards', (0, 0, 0, 1, 1))])}
+  </tbody></table></div>
+  <p class="disclaimer">D400 and E600 channels come with galvanised steel top-edge reinforcement and heavy-duty ductile iron gratings. Where traffic conditions are uncertain, choose the higher class. Gratings: single slot, double slot, ductile slot and triangular slot. Standard unit length 1,000 mm.</p>
+</div></section>
+
+<section class="section soft" id="storage"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Underground storage &amp; rainwater harvesting</div><h2>Catch it. Filter it. Put it to work.</h2>
+  <p class="lead">One underground platform, three strategies. Interlocking modular crates form a high-void structure beneath car parks, podiums and landscapes. How the structure is wrapped and connected decides its job.</p></div>
+  <div class="trio">
+    <div class="t rv"><img src="assets/img/storage-recharge.jpg" alt="Groundwater recharge with permeable wrap" loading="lazy"><div><h4>1 · Groundwater recharge</h4><p>A permeable geotextile wrap lets water percolate into the soil. Suits permeable ground and by-laws that require recharge structures.</p></div></div>
+    <div class="t rv d1"><img src="assets/img/storage-attenuation.jpg" alt="Stormwater attenuation with impermeable wrap and controlled outlet" loading="lazy"><div><h4>2 · Stormwater attenuation</h4><p>An impermeable geomembrane makes a watertight tank; a controlled outlet releases flow at the rate the drain can accept.</p></div></div>
+    <div class="t rv d2"><img src="assets/img/storage-harvesting.jpg" alt="Rainwater harvesting with pumped reuse" loading="lazy"><div><h4>3 · Rainwater harvesting</h4><p>Pre-filtered roof water is stored, then pumped to irrigation, flushing, cooling-tower make-up and washing.</p></div></div>
+  </div>
+  <div class="split" style="margin-top:50px;align-items:start;gap:40px">
+    <div class="rv"><h3>Typical module specification</h3><div class="table-scroll"><table class="spec navy"><tbody>
+      <tr><td>Module type</td><td>Modular geocellular polypropylene, standard and heavy duty</td></tr>
+      <tr><td>Void ratio</td><td>Above 95% usable storage</td></tr>
+      <tr><td>Capacity</td><td>Recharge pits up to 5,000 m³ and beyond</td></tr>
+      <tr><td>Traffic duty</td><td>Heavy-duty modules for car parks and roads</td></tr>
+      <tr><td>Design life</td><td>50 to 60 years, recyclable material</td></tr>
+      <tr><td>Wrap</td><td>Geotextile (recharge) or geomembrane (attenuation, harvesting)</td></tr>
+      <tr><td>Access</td><td>Inspection chambers; CCTV and jetting through the open cells</td></tr>
+      <tr><td>Pre-filtration</td><td>Silt trap or filter at every inlet</td></tr>
+    </tbody></table></div></div>
+    <div class="rv d1"><h3>Sizing at a glance</h3>
+      <div class="formula">V = A × R × C</div>
+      <p style="font-size:.92rem">A = roof catchment (m²), R = design rainfall (m), C = runoff coefficient, typically 0.8 to 0.9 for roofs. Illustration: 5,000 m² × 0.10 m × 0.85 = 425 m³ per 100 mm event. Final volume also reflects daily demand and the permitted discharge rate.</p>
+      <h4 style="margin-top:22px">Rainwater harvesting chain</h4>
+      <div class="chips"><span>Roof catchment</span><span>First flush diverter</span><span>Filter</span><span>Underground storage</span><span>Pump &amp; treatment</span><span>Reuse</span></div>
+      <p style="font-size:.86rem;color:var(--muted);margin-top:12px">Overflow beyond storage is routed to a recharge pit or the drain. Installed in eight steps, from survey and excavation to backfill and access.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="sites"><div class="wrap">
+  <div class="section-head rv"><div class="eyebrow">Application-wise solutions</div><h2>The right system for every site.</h2><p class="lead">Typical combinations of roof drainage, channels and underground storage.</p></div>
+  <div class="panel on" style="grid-template-columns:repeat(4,1fr)">
+    {''.join(f'<div class="app c-earth rv"><h4>{t}</h4><p>{d}</p></div>' for t, d in [
+      ('Airports & terminals', 'Siphonic roofs · E600 / D400 apron channels · attenuation tank'),
+      ('Malls & commercial centres', 'Siphonic roofs · B125 / C250 ramp channels · harvesting for flushing and cooling'),
+      ('Warehouses & logistics', 'Siphonic roofs · E600 yard channels · attenuation before discharge'),
+      ('Factories & industrial sites', 'Siphonic roofs · heavy-duty channels · harvesting for process water'),
+      ('Residential communities', 'A15 / B125 channels · recharge pits · harvesting for gardens'),
+      ('Hotels, campuses & offices', 'Landscape channels · harvesting for irrigation · recharge'),
+      ('Roads & urban infrastructure', 'C250 / D400 channels · attenuation under verges and medians'),
+      ('Podiums, basements & car parks', 'B125 channels · heavy-duty storage beneath the slab')])}
+  </div>
+  <div class="split rv" style="margin-top:56px;align-items:start;gap:40px">
+    <div><h3>Indian regulatory &amp; standards context</h3>
+      <ul class="ticks" style="font-size:.92rem">
+        <li>NBC 2016, Part 9, Section 2 (Drainage and Sanitation): design of drains for rain and storm water, roof drainage pipe sizing, rainwater harvesting and groundwater recharge</li>
+        <li>IS 15797:2008, roof-top rainwater harvesting guidelines: runoff coefficients, first flush, filtration, storage and recharge structures</li>
+        <li>CGWA / CGWB guidelines and state and municipal by-laws on recharge and harvesting thresholds</li>
+        <li>EN 1433, EN 1253, BS 8490 and BS EN 12056-3 product and design standards</li>
+      </ul></div>
+    <div><h3>How we deliver</h3>
+      <div class="steps" style="grid-template-columns:repeat(5,1fr)">{''.join(f'<div class="s"><h4 style="font-size:.95rem">{x}</h4></div>' for x in ['Assess', 'Calculate', 'Supply', 'Install support', 'Commission'])}</div>
+      <p style="font-size:.88rem;color:var(--muted);margin-top:18px">Local permissions, test documentation and authority acceptance are project-specific. ISEPL shares available documentation and advises on what your site needs. Send us the roof plan and site details for a sizing recommendation and layout.</p></div>
+  </div>
+</div></section>
+
+<section class="section soft" style="padding-bottom:80px"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Proven worldwide</div><h2>Trusted on landmark roofs.</h2><p class="lead">Siphonic technology is the preferred choice for the world’s largest roofs: airports, stadiums, data centres, logistics hubs and factories.</p></div>
   <div class="prod-grid">
     <div class="prod rv"><div class="ph"><img src="assets/img/stadium-roof.jpg" alt="Stadium roof" loading="lazy"></div><div class="bd"><h3>Stadiums &amp; airports</h3><p style="margin:0">Huge catchment areas drained with minimal pipework.</p></div></div>
