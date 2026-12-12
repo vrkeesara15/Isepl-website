@@ -134,8 +134,8 @@ FIRE = dict(
     meta_desc='Electrical and IT panel fire suppression, lithium-ion battery fire suppression, clean agent systems, fire curtains and fire doors for industrial and commercial buildings.',
     hero_img='assets/img/fire-curtain-hall.jpg', hero_pos='center',
     h1='Stop fire where it starts. Contain it where it spreads.',
-    lead='Engineered fire suppression and passive fire protection for industrial and commercial facilities: from automatic in-panel systems and lithium-ion battery protection to fire curtains and rated fire doors.',
-    subnav=[('risks', 'Critical risks'), ('solutions', 'Solutions'), ('standards', 'Standards'), ('applications', 'Applications')],
+    lead='Critical asset and hazard suppression for industrial, infrastructure and residential projects: autonomous microcapsule suppressors, clean-agent panel and lithium-ion battery protection, aspirating smoke detection, fire curtains and rated fire doors.',
+    subnav=[('risks', 'Critical risks'), ('autonomous', 'Autonomous suppression'), ('solutions', 'Solutions'), ('standards', 'Standards'), ('applications', 'Applications')],
     body=f'''<section class="section" id="risks"><div class="wrap">
   <div class="section-head rv"><div class="eyebrow">Critical risks</div><h2>Modern facilities face modern fire risks.</h2><p class="lead">Most fires in commercial and industrial buildings start inside equipment: electrical panels, server racks and battery systems. Targeted, automatic suppression stops them early, before they can spread or force a shutdown.</p></div>
   <div class="stats">
@@ -143,6 +143,62 @@ FIRE = dict(
     <div class="stat rv d1">{icon('battery', ' style="width:34px;height:34px;color:var(--fire);margin-bottom:14px"')}<b style="font-size:1.25rem">Lithium-ion batteries</b><span>Thermal runaway in battery storage, UPS rooms and EV charging.</span></div>
     <div class="stat rv d2">{icon('server', ' style="width:34px;height:34px;color:var(--fire);margin-bottom:14px"')}<b style="font-size:1.25rem">Data &amp; control rooms</b><span>High-value equipment that cannot tolerate water or downtime.</span></div>
     <div class="stat rv d3">{icon('users', ' style="width:34px;height:34px;color:var(--fire);margin-bottom:14px"')}<b style="font-size:1.25rem">Life safety</b><span>Smoke and fire spread through openings, atriums and escape routes.</span></div>
+  </div>
+</div></section>
+
+<section class="section soft" id="autonomous"><div class="wrap">
+  <div class="split" style="align-items:center">
+    <div class="rv">
+      <div class="eyebrow">Microencapsulated fire suppression</div>
+      <h2>Autonomous suppression, right at the source of ignition.</h2>
+      <p class="lead">Stand-by for five years. Activates automatically when heat reaches the trigger temperature. No power supply, no maintenance, no alteration to existing equipment.</p>
+      <p>Every product is built from <b>tens of thousands of microcapsules</b>: tiny polymer shells holding an environmentally friendly gaseous fire-suppression agent. When the heat of a fire reaches the activation temperature, the shells burst and release the agent, which <b>displaces oxygen and cools the surface</b> to extinguish the flame where it starts.</p>
+      <div class="callout"><b>Think of it as an airbag for electrical panels.</b><p>An extra layer of protection that works locally and autonomously, alongside the fire protection already installed.</p></div>
+    </div>
+    <figure class="figure rv d1" style="margin:0;background:#3a3d42"><img src="assets/img/fire-capsule-burst.jpg" alt="A microcapsule shell bursting and releasing suppression agent" loading="lazy"><figcaption style="color:#c9ced6">Capsule shell bursts and releases the agent.</figcaption></figure>
+  </div>
+  <div style="margin-top:60px">{steps([('Stand-by', 'Sealed capsules remain inert for 5 years. No power, no upkeep.'), ('Heat detected', 'Activates at 120 °C (sticker) or 150 °C (cord).'), ('Capsules burst', 'Agent is released throughout the protected enclosure.'), ('Fire suppressed', 'Oxygen displaced and surface cooled; cord prevents re-ignition for 30+ min.')]).replace('class="steps"', 'class="steps four"')}</div>
+  <div class="glance rv" style="margin-top:40px">
+    <div class="c-air"><b>5 years</b><span>Stand-by with no maintenance</span></div>
+    <div class="c-water"><b>−50 to +80 °C</b><span>Operating temperature range</span></div>
+    <div class="c-fire"><b>Up to 90%</b><span>Accepted humidity</span></div>
+    <div style="--c:#d6312b"><b>A · B · E</b><span>Fire classes suppressed</span></div>
+    <div class="c-earth"><b>No power</b><span>Fully autonomous operation</span></div>
+  </div>
+
+  <h3 style="margin:70px 0 22px;font-size:1.6rem" class="rv">Product range</h3>
+  <article class="cat rv">
+    <div class="imgs"><img src="assets/img/fire-sticker.jpg" alt="Sticker-type fire suppressor plate" loading="lazy"><img src="assets/img/fire-classes.jpg" alt="Fire classes A, B and E" loading="lazy" style="max-height:120px"></div>
+    <div><h3>Sticker-type fire suppressor</h3><span class="sub">Plate type · models P, 15 and 25</span>
+      <p>A miniature, self-contained plate fixed <b>inside</b> a socket, junction box or panel, above the point where a short circuit, overheating or spark may occur. Flexible, light and easy to install in confined spaces; suitable for enclosures rated IP20 or higher.</p>
+      <div class="table-scroll"><table class="spec"><thead><tr><th>Model</th><th>Plate size</th><th>Protects enclosure volume</th></tr></thead><tbody>
+        <tr><td>P</td><td>30 × 30 mm</td><td>Up to 0.3 L</td></tr><tr><td>15</td><td>45 × 85 mm</td><td>Up to 15 L</td></tr><tr><td>25</td><td>65 × 110 mm</td><td>Up to 25 L</td></tr></tbody></table></div>
+      <p class="note">Activation temperature 120 °C · humidity up to 90% · operating range −50 °C to +80 °C · warranty 5 years after installation.</p></div>
+  </article>
+  <article class="cat rv" style="--accent:#e9a800">
+    <div class="imgs"><img src="assets/img/fire-cord.jpg" alt="Cord-type fire suppressor" loading="lazy"><img src="assets/img/fire-panel-cord.jpg" alt="Cord suppressor laid inside an electrical panel" loading="lazy"></div>
+    <div><h3>Cord-type fire suppressor</h3><span class="sub">Flexible cord · models MS, 1, 2 and 3</span>
+      <p>An elastic cord of variable length, cut to suit the enclosure and laid inside medium to large distribution boxes and electrical panels. A high-temperature-resistant, gas-permeable mesh keeps it strong and flexible and lets the agent release along its full length.</p>
+      <div class="table-scroll"><table class="spec"><thead><tr><th>Model</th><th>1 m protects</th><th>Recommended for volumes up to</th></tr></thead><tbody>
+        <tr><td>MS</td><td>50 L</td><td>200 L</td></tr><tr><td>1</td><td>100 L</td><td>400 L</td></tr><tr><td>2</td><td>200 L</td><td>800 L</td></tr><tr><td>3</td><td>300 L</td><td>1,200 L</td></tr></tbody></table></div>
+      <p class="note">Activation 150 °C · prevents re-ignition for 30+ minutes · 5-year warranty.</p></div>
+  </article>
+  <article class="cat rv" style="--accent:var(--water)">
+    <div class="imgs"><img src="assets/img/fire-paint.jpg" alt="Paint-type fire suppressing coating" loading="lazy"></div>
+    <div><h3>Paint-type fire suppressor</h3><span class="sub">Industrial coating · technical data on request</span>
+      <p>Turns any coated surface into a fire-suppressing surface. Viscosity, adhesion and working temperature can be adjusted to the requirement, which suits it to industrial use, cable channels and other surfaces that need fire prevention. The same technology can also be applied to tapes, plates, powders and multilayer composites.</p></div>
+  </article>
+
+  <div class="split" style="margin-top:50px;align-items:start;gap:40px">
+    <div class="rv"><h3>Selection guide</h3><div class="table-scroll"><table class="spec navy"><thead><tr><th>Protected equipment</th><th>Recommended product</th></tr></thead><tbody>
+      <tr><td>Wall sockets, switches, small junction boxes</td><td>Sticker P</td></tr>
+      <tr><td>Electrical boxes up to 15 L / 25 L</td><td>Sticker 15 / Sticker 25</td></tr>
+      <tr><td>Distribution boards, switchgear and control panels, up to 1,200 L</td><td>Cord MS, 1, 2 or 3 (sized per enclosure)</td></tr>
+      <tr><td>Cable channels and surfaces needing fire prevention</td><td>Paint-type coating / cord</td></tr></tbody></table></div></div>
+    <div class="rv d1"><h3>Where it protects</h3>
+      <p><b>Public &amp; commercial:</b> schools, universities, hospitals, shopping centres, museums, warehouses, manufacturing areas and large residential and office buildings.</p>
+      <p><b>Industry &amp; transport:</b> automotive and petroleum industries, gas stations, subways, buses and electrical power generation: anywhere electrical wiring exists.</p>
+      <div class="chips"><span>Buildings</span><span>Houses</span><span>Factories</span><span>Server rooms</span><span>Sockets</span><span>Switchboards</span><span>Transport</span><span>Underground</span></div></div>
   </div>
 </div></section>
 ''',
@@ -155,8 +211,8 @@ FIRE = dict(
              points=['Early detection of off-gassing and heat', 'Suppression and cooling to tackle thermal runaway', 'Rack, cabinet and container level solutions']),
         dict(icon='server', title='Clean agent & inert gas systems', desc='Total flooding systems for data centres, server rooms, control rooms and archives.',
              points=['Safe for occupied spaces', 'No water damage to critical assets', 'Aspirating smoke detection for very early warning', 'Integration with fire alarm and BMS']),
-        dict(icon='mist', title='Water mist, sprinkler & hydrant networks', desc='Engineered water-based protection, from high-pressure water mist to sprinkler grids, hydrants and pump rooms.',
-             points=['Wet-pipe and pre-action sprinkler systems', 'Hydrant networks and pump rooms', 'Low water use with water mist']),
+        dict(icon='detect', title='Firefighting hardware, ASD & water networks', desc='Heavy-duty nozzles, self-oscillating monitors, precision aspirating smoke detection (ASD) piping, and engineered water-based protection.',
+             points=['Self-oscillating monitors and heavy-duty nozzles', 'ASD sampling networks for very early warning', 'Water mist, sprinkler and hydrant networks with pump rooms']),
         dict(img='assets/img/fire-curtain-accordion.jpg', title='Fire & smoke curtains', desc='Automatic curtains that stay hidden until needed, then deploy to compartmentalise openings, atriums and lobbies.',
              points=['Automatic, accordion, egress and fixed types', 'Tested to EN 1634-1 and EN 12101-1', 'Up to 120 minutes integrity and radiation performance', 'Large openings with no visible barrier']),
         dict(img='assets/img/fire-door-glazed.jpg', title='Fire doors & glazed fire partitions', desc='Rated steel, shaft and glazed fire doors for staircases, lift lobbies, shafts and corridors.',
@@ -170,9 +226,11 @@ FIRE = dict(
       <li>Fire doors with 30 to 120 minute ratings for stairwells, lift lobbies, shafts and basements</li>
       <li>Fire curtains tested for integrity (E), radiation (EW), insulation (EI) and smoke control (Sa)</li>
       <li>Suppression designed in line with NFPA and relevant IS standards</li>
+      <li>Autonomous suppressors referenced to NBC 2016 Part 4 (Fire and Life Safety) and Part 8 (Building Services, electrical installations); they supplement, and do not replace, code-required extinguishers (IS 15683:2018, IS 2190) and gaseous systems (IS 15493)</li>
       <li>Documentation that supports first-time inspection clearance</li>
     </ul>
-    <div class="chips"><span>NBC</span><span>IS 3614</span><span>EN 1634-1</span><span>EN 12101-1</span><span>NFPA</span></div>
+    <p style="font-size:.88rem;color:var(--muted)">Approvals are project-specific: product test reports, third-party approvals and acceptance by the local fire authority or insurer depend on the site. ISEPL shares available documentation and advises on the approvals needed.</p>
+    <div class="chips"><span>NBC 2016</span><span>IS 3614</span><span>IS 15683</span><span>IS 15493</span><span>EN 1634-1</span><span>EN 12101-1</span><span>NFPA</span></div>
   </div>
 </div></section>
 ''',

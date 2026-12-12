@@ -661,3 +661,6 @@ p { margin: 0 0 1em; }
   .cp-els { grid-template-columns: 1fr; }
   .glance { grid-template-columns: repeat(2, 1fr); }
 }
+.steps.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1080px) { .steps.four { grid-template-columns: repeat(2, 1fr); row-gap: 30px; } .steps.four .s::after { display: none; } }
+@media (max-width: 680px) { .steps.four { grid-template-columns: 1fr; } }
